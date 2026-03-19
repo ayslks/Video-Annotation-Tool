@@ -1,0 +1,26 @@
+[
+  {
+    "label": "投篮",
+    "start_frame": 63,
+    "key_frame": 309,
+    "end_frame": 395
+  },
+  {
+    "label": "投篮",
+    "start_frame": 143,
+    "key_frame": 154,
+    "end_frame": 165
+  },
+  {
+    "label": "投篮",
+    "start_frame": 17,
+    "key_frame": 29,
+    "end_frame": 41
+  },
+  {
+    "label": "投篮",
+    "start_frame": 178,
+    "key_frame": 187,
+    "end_frame": 204
+  }
+]
